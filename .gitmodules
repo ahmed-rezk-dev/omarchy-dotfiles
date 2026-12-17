@@ -28,3 +28,6 @@
 [submodule "tmux/plugins/tmux-online-status"]
 	path = tmux/plugins/tmux-online-status
 	url = https://github.com/tmux-plugins/tmux-online-status
+[submodule "dotbot"]
+	path = dotbot
+	url = https://github.com/anishathalye/dotbot.git
