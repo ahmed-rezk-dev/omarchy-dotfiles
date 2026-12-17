@@ -6,14 +6,17 @@
       relink: true
 
 - link:
-    ~/.config/tmux: tmux
+    ~/.config/tmux/tmux.conf: tmux/tmux.conf
+    ~/.config/tmux/tmux.conf.local: tmux/tmux.conf.local
     ~/.config/workmux: workmux
-    ~/.config/lazygit: lazygit
-    ~/.config/git: gitconfig
-    ~/.config/fish: fish
+    ~/.config/lazygit/config.yml: lazygit/config.yml
+    ~/.config/git/config: gitconfig
+    ~/.config/fish/config.fish: fish/config.fish
+    ~/.config/fish/fish_plugins: fish/fish_plugins
     ~/.config/starship.toml: starship
-    ~/.config/hypr: hyprland
-    ~/.config/foot: foot
+    ~/.config/hypr/hyprsunset.conf: hyprland/hyprsunset.conf
+    ~/.config/hypr/input.lua: hyprland/input.lua
+    ~/.config/foot/foot.ini: foot/foot.ini
     ~/.config/opencode: opencode
     ~/.config/omp: omp-agent
     ~/.config/pi-agent: pi-agent
@@ -21,5 +24,10 @@
     ~/.config/agents: agents
     ~/.config/.opencode: .opencode
 
+# Note: Do NOT symlink entire ~/.config/tmux, ~/.config/fish, or ~/.config/hypr
+# directories — Omarchy and Fisher manage files inside them.
+# Only symlink the files you actually control.
+
 - shell:
   - git submodule update --init --recursive tmux/plugins
+  - echo "Install complete. Run 'fisher update' to install Fish plugins if needed."
