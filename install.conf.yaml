@@ -1,0 +1,25 @@
+- clean: ['~']
+
+- defaults:
+    link:
+      create: true
+      relink: true
+
+- link:
+    ~/.config/tmux: tmux
+    ~/.config/workmux: workmux
+    ~/.config/lazygit: lazygit
+    ~/.config/git: gitconfig
+    ~/.config/fish: fish
+    ~/.config/starship.toml: starship
+    ~/.config/hypr: hyprland
+    ~/.config/foot: foot
+    ~/.config/opencode: opencode
+    ~/.config/omp: omp-agent
+    ~/.config/pi-agent: pi-agent
+    ~/.config/pi-agent-skills: pi-agent-skills
+    ~/.config/agents: agents
+    ~/.config/.opencode: .opencode
+
+- shell:
+  - git submodule update --init --recursive tmux/plugins
