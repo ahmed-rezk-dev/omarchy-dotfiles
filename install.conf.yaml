@@ -18,6 +18,7 @@
     ~/.config/hypr/hyprsunset.conf: hyprland/hyprsunset.conf
     ~/.config/hypr/input.lua: hyprland/input.lua
     ~/.config/foot/foot.ini: foot/foot.ini
+    ~/.config/environment.d/shell.conf: environment.d/shell.conf
     ~/.config/opencode: opencode
     ~/.config/omp: omp-agent
     ~/.config/pi-agent: pi-agent
